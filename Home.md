@@ -1,1 +1,4 @@
-Welcome to the camouflage-logi-and-software--feat.-Mihayang-design-bureau wiki!
+#hello world 
+
+这个是米哈杨设计局的开源涂装教程，欢迎在评论区提供留言与建议，我们会在群里当谈资讨论的！
+
