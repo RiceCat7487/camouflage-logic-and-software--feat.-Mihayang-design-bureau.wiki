@@ -29,7 +29,7 @@
 ![010](https://user-images.githubusercontent.com/113434873/208292810-69b68968-ed1b-4c8a-87bf-fb2ec9f418c6.jpg)
 ![011](https://user-images.githubusercontent.com/113434873/208292904-bd0d0b11-b450-4ed8-9520-0157aba1e1da.jpg)  
 
-随后重启cdk能看到地面贴图变灰了  
+——随后重启cdk能看到地面贴图变灰了  
 
 ![012](https://user-images.githubusercontent.com/113434873/208292920-766f48eb-8ed3-4d2e-86ee-89255d92cfab.jpg)  
 
@@ -41,7 +41,7 @@
 
 ![014](https://user-images.githubusercontent.com/113434873/208292931-3ce3ae4d-4263-44e8-8adb-6c459dfdcc2d.jpg)  
 
-按图中选项更改设置  
+——按图中选项更改设置  
 
 ![015](https://user-images.githubusercontent.com/113434873/208292973-9f1199d0-a0d0-4cbf-a208-863a5a90fa3b.jpg)
 ![016](https://user-images.githubusercontent.com/113434873/208292976-1472445c-18c7-4204-8840-373c68396efc.jpg)
@@ -51,7 +51,7 @@
 
 ![018](https://user-images.githubusercontent.com/113434873/208292986-0b416ad6-fe3d-40fa-b134-b97f6e01379d.jpg)  
 
-筛选模型  
+——筛选模型  
 
 ![019](https://user-images.githubusercontent.com/113434873/208292994-9a8cd927-4adf-4c98-82eb-50e48a649f29.jpg)  
 
@@ -59,7 +59,7 @@
 
 ![020](https://user-images.githubusercontent.com/113434873/208293004-5174917f-1126-4835-9fe9-2dd2f7f2e475.jpg)  
 
-地面添加进来了从这里更改y轴高度将其与预览模型底面接触  
+——地面添加进来了从这里更改y轴高度将其与预览模型底面接触  
 
 ![021](https://user-images.githubusercontent.com/113434873/208293009-2cbf73ae-074a-48ca-91c2-6f12331c37d6.jpg)  
 
