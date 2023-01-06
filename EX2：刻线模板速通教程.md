@@ -27,10 +27,11 @@
 <img width="1280" alt="014" src="https://user-images.githubusercontent.com/113434873/210946479-04462089-a7c9-4c7b-acc3-f741a25e0a37.png">  
 然后细部自己处理一下调整一下各图层透明度至自己满意即可
 <img width="1280" alt="015" src="https://user-images.githubusercontent.com/113434873/210946523-b7c35257-9a66-402f-a429-c96c398ea000.png">  
-那么就结束了 当然这只是一个应急和摆烂的方案 如果你觉得做出来的刻线不满意 有两个选择  
+那么这篇教程到这里就结束了 当然这只是一个应急和摆烂的方案  
+如果你觉得做出来的刻线不满意 有两个选择：  
 你要么找个好点的n文件再处理 要么就滚去自己画  
 什么 不会画？钢笔+间距完事  
-什么 你还不会？滚你妈的 滚出去
+什么 你还不会？滚你妈的 滚出去  
 ![Z`AXC7%DNTXFBMHBKJV)I71](https://user-images.githubusercontent.com/113434873/210947279-d77265cc-c644-4209-af2a-9cbc35a782e1.gif)  
 <img width="1280" alt="016" src="https://user-images.githubusercontent.com/113434873/210946716-7484bd85-03fa-447f-be9d-c6a5e2a2cd6f.png">
 
