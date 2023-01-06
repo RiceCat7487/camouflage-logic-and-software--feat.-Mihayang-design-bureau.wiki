@@ -1,5 +1,5 @@
 最近很多人来问 那既然我来了 我就得讲两句 想学就仔细看跟着做 一目十行头痛后果自负 看完不会自己跳一下火山口  
-![5HD978_W3_Q_IA3%Y9Q7TWA](https://user-images.githubusercontent.com/113434873/210944911-ca69c2b0-0e8f-47ef-9454-cbe374c49b03.jpg)
+![5HD978_W3_Q_IA3%Y9Q7TWA](https://user-images.githubusercontent.com/113434873/210944911-ca69c2b0-0e8f-47ef-9454-cbe374c49b03.jpg)  
 首先打开游戏选到你想要的飞机导出一份涂装模板 不会有人连这个都不会吧我测  
 或者去涂装站下一份历史涂装 都行 总之有n文件就行  
 <img width="1280" alt="001" src="https://user-images.githubusercontent.com/113434873/210945294-0e6cb473-661a-40e3-a62a-b1676ca275a1.png">  
